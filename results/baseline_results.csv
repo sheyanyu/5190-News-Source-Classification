@@ -1,0 +1,4 @@
+Model,Training Samples,Validation Accuracy
+Majority Class,10239,0.5022789425706472
+Neural Baseline (Original),3258,0.6636280765724704
+Neural Baseline (Expanded),10239,0.7702825888787602

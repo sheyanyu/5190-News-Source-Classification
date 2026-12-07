@@ -1,0 +1,11 @@
+{
+  "ml_weight": 0.9,
+  "cnn_weight": 0.1,
+  "ml_std": 0.9718745479587357,
+  "cnn_std": 3.691152572631836,
+  "label_map": {
+    "Fox News": 0,
+    "NBC News": 1
+  },
+  "ml_direction": 1
+}

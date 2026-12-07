@@ -1,0 +1,7 @@
+Model,Data Source,Accuracy
+Tuned SVM,original,0.8217821782178217
+Tuned SVM,scraped,0.8876933422999328
+Logistic Regression,original,0.8203677510608204
+Logistic Regression,scraped,0.8796234028244788
+Ensemble,original,0.826025459688826
+Ensemble,scraped,0.8903833221250841

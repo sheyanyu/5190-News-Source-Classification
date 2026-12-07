@@ -1,0 +1,5 @@
+Prediction Category,Count,Percentage
+Both Correct,1771,80.72
+Only ML Correct,137,6.24
+Only CNN Correct,68,3.1
+Both Incorrect,218,9.94

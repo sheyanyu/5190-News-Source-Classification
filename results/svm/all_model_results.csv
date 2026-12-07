@@ -1,0 +1,13 @@
+Model,Validation Accuracy
+Majority Class,0.5022789425706472
+Neural Baseline (Original),0.6636280765724704
+Neural Baseline (Expanded),0.7702825888787602
+TF-IDF + Linear SVM (Unigram),0.7953509571558797
+TF-IDF + Linear SVM (Word 1-2 grams),0.8062898814949864
+TF-IDF + Linear SVM (Char 3-5 grams),0.8176845943482224
+TF-IDF + Linear SVM (Word + Char),0.8295350957155879
+Tuned Combined SVM,0.8226982680036463
+SVM (Word + Char + Linguistic),0.8568824065633546
+Tuned SVM (Word + Char + Linguistic),0.8664539653600729
+Logistic Regression (Word + Char + Linguistic),0.8605287146763901
+Ensemble (SVM + Logistic Regression),0.8696444849589791

@@ -1,0 +1,6 @@
+Feature Set,Validation Accuracy
+Linguistic Only,0.7634457611668186
+Word Only,0.8062898814949864
+Character Only,0.8176845943482224
+Word + Character,0.8295350957155879
+Word + Character + Linguistic,0.8568824065633546
